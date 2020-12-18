@@ -12,10 +12,10 @@ we've used the directed weighted graph as the infrastructure to run the "Pokemon
 
 ## API
 * NodeData- this class implements the interface of "node_data" and it represent the nodes in the graph.
-every node have a key, weight, info, tag and a location which is an inner class which implements the interface of "geo_location" which represent a 3D location. NodeData contains the following methods:
+every node have a key, weight, info, tag and a location. NodeData contains the following methods:
 simple constructor with a given key,method that returns given node's key, methods to set\get the node's location,tag(used in algorithms),info and weight, 'equals' and 'toString' unique methods to the NodeData.
 
-* GeoLocation (inner class in NodeData) - this inner class represents a 3D location object, which contains x,y,z values, and also can build an empty new location object or create one with given values, class also contains an option to calculate the *distance* between given different locatin to ours.
+* GeoLocation (inner class in NodeData) - this inner class implements the interface "geo_location" that represents a 3D location object, which contains x,y,z values, and also can build an empty new location object or create one with given values, class also contains an option to calculate the *distance* between given different locatin to ours.
 
 * DWGraph_DS- this class represents the graph and it has an inner class "EdgeData".
 this class contains the following methods:
@@ -23,14 +23,20 @@ a method that returns a specific node according to a given id, a methods that re
 
 * EdgeData -  (inner class in DWGraph_DS) implements the interface "edge_data" and represents the edges which connect the nodes, every edge have a positive weight, a source- the node the edge came from, a destination- the node the edge goes to, info and tag(used basically for algorithms).
 
+* DWGraph_Algo - this class allows you to conduct several algorithms on the graph, you can init a directed weighted graph to this object and run some functions like:
 
-* DWGraph_Algo- this class allows you the make some manipulations over the graph. you can init a directed weighted graph graph run some functions like:
--copy- make a deep copy of the graph
--isconnected- check if the graph is strongly connected( you can go from every node to every node) using a BFs algorithm and the reversing alll the graph and run agaim the BfS from the same node
--shortestpathdist- return the shortest path (by the edges weight) between 2 nodes.
--shortestpath- return a list of nodes of the shortest path 
--save- save a file of the graph in a Json form.. in this method we used the GSon library of google
--load- load a saved Json file and create anew graph.  in this method we used the GSon library of google
+      Copy - make a deep copy of the graph
+
+      isConnected - check if the graph is strongly connected(you can go from every node to every node) using a BFS algorithm and the reversing alll 
+       the graph and run agaim the BFS from the same node.
+
+      ShortestPathDist - return the shortest path (by the edges weight) between 2 nodes.
+
+      ShortestPath - return a list of nodes of the shortest path. 
+
+      Save - save a file of the graph in a Json form. in this method we used the GSON library of google
+
+      Load - load a saved Json file and create a new graph. in this method we used the GSON library of google
 
 ## gameClient
 
