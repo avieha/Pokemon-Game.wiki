@@ -60,6 +60,23 @@ json2Pokemons- turns a JSON string of pokemons into a list of CL_Pokemon.
 UpdateEdge&isOnEdge- calculating for a pokemon his edge according to his Geo Location object.
 Range2D & Range2Range - calcultaing the graph's range(helps to determine the graph size).
 
-*
+* Login - this class represents the Login screen at the beginning of the game, where client can enter id and level number.
 
-*
+![image](https://user-images.githubusercontent.com/73400995/102615673-f63e7c00-413e-11eb-9869-609eac02b420.png)
+
+_Login screen example_
+
+the login screen will continue to the game **only after** it made sure that the ID entered is correct(9 digits, numbers only, not 000000000)
+
+![image](https://user-images.githubusercontent.com/73400995/102615810-3140af80-413f-11eb-8480-91b70a44a393.png)
+
+_invalid id message_
+
+
+* MyFrame - This class represents GUI class to present the pokemons game on a graph, with countdown & agents scores shown on the screen.
+the frame contains the Arena on which the game runs all the time, and a Range2Range object in order to let the window the abillity to be resizable, also contains a countdown that gets from the server which shows how much more time left to the game's end.
+this class contains the following methods:
+builder, update-keeps the frame updated with current info from the game server, update frame- which refreshs the window along the game, paint & paint components which calls the other methods such as draw info, draw agents, draw pokemons, draw clock, draw node and draw edge at every 'move' of the game.
+
+* Ex2 - this class represents the main program which takes details from the client (id and level number), initializes and run the game using Thread.
+this class contains 5 objects such as level number, id of the player, a 'window' to show the game runnig, an 'Arena' to put into the game and a HashMap to be used by the algorithms that calculates the best itinerary for each agent.
