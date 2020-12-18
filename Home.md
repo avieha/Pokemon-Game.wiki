@@ -6,7 +6,7 @@
 This project is made of two parts. at the first part we've implemented a directed weighted graph, and at the second part 
 we've used the directed weighted graph as the infrastructure to run the "Pokemon" game.
 
-## Java Classes
+## Game Directories
 * [API](#api)
 * [gameClient](#gameClient)
 
@@ -42,11 +42,23 @@ a method that returns a specific node according to a given id, a methods that re
 
 ## gameClient
 
-* 
+* CL_Agent - this class represents and agent, including id, score, location on the graph, speed, current edge and current node. the agent also contains a DWGraph_DS which represents the graph of the game.
+the agent contains following methods:
+'update' to load the details for the agent from a json file, and 'tostring' & 'toJSON' to do the opposite. 
+getters/setters to most of the variables(curr/next node, speed, value, location, money).
 
-*
+* CL_Pokemon - this class represents a pokemon object, including info such as location, value and specific edge where it lyies on.
+the pokemon contains the following methods:
+get/set current edge, get location, get type(indicates the specific edge the pokemon lyies on), get value of the pokemon.
 
-*
+* Arena - This class represents a multi Agents Arena which move on a graph - grabs Pokemons and. including list's that represents the current pokemons, agents and current graph. this is basically where the game happens. 
+this class contains following methods:
+setters/getters for each list, agents, pokemons, graph info.
+Also contains some static methods:
+getAgents- turns a JSON string of agents into a list of CL_Agent.
+json2Pokemons- turns a JSON string of pokemons into a list of CL_Pokemon.
+UpdateEdge&isOnEdge- calculating for a pokemon his edge according to his Geo Location object.
+Range2D & Range2Range - calcultaing the graph's range(helps to determine the graph size).
 
 *
 
