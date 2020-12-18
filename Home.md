@@ -38,10 +38,16 @@ a method that returns a specific node according to a given id, a methods that re
 
       Load - load a saved Json file and create a new graph. in this method we used the GSON library of google
 
+* Vertex - (inner class in DWGraph_Algo) an inner class that attaches a node with a double weight value to make easy the use of the dijkstra algorithm in the methods, useful for maintaining the shortest path from src to this node.
+
 ## gameClient
 
+* 
+
 *
+
 *
+
 *
-*
+
 *
