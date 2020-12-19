@@ -80,3 +80,7 @@ builder, update-keeps the frame updated with current info from the game server, 
 
 * Ex2 - this class represents the main program which takes details from the client (id and level number), initializes and run the game using Thread.
 this class contains 5 objects such as level number, id of the player, a 'window' to show the game runnig, an 'Arena' to put into the game and a HashMap to be used by the algorithms that calculates the best itinerary for each agent.
+
+![image](https://user-images.githubusercontent.com/73400995/102698421-badaa500-4245-11eb-9a82-48beaa5d3186.png)
+
+_Exapmle: the game running level 22 with id 123456789_
