@@ -7,6 +7,7 @@ at the and of the game, all of the agent's values are being summed together and 
 each agent have his own 'speed' which increases if he eats more pokemons. 
 
 ![image](https://user-images.githubusercontent.com/73400995/102715887-dba40880-42e0-11eb-85c9-a8224d572145.png)
+
 _level 23: Agents are marked as red Ovals, Pokemons from the bigger node to the smaller one(by id) are marked as yellow, and Pokemons from the smaller to the bigger node as green. each agent 'carries' his current score above his head._
 
 <img width="157" alt="scores" src="https://user-images.githubusercontent.com/73400995/102710498-6ffb7480-42bb-11eb-849f-1efe8cb017b6.png">
