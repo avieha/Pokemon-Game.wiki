@@ -69,7 +69,7 @@ Dijkstra's algorithm, BFS traversal, Kosaraju's- BFS based simple algorithm that
 5) Print distance array dist[] to print all shortest
    paths.
 
-The algorithm uses a min-priority queue and runs in time {\displaystyle \Theta ((|V|+|E|)\log |V|)}{\displaystyle \Theta ((|V|+|E|)\log |V|)}(where {\displaystyle |V|}|V| is the number of nodes and {\displaystyle |E|}|E| is the number of edges)
+The algorithm uses a min-priority queue and runs in time O((|V|+|E|)log |V|) (where |V| is the number of nodes and |E| is the number of edges).
 
 * BFS traversal:
 Let's examine the BFS algorithm on the following undirected graph:
@@ -104,6 +104,8 @@ Time Complexity: O(V+E) where V is number of vertices in the graph and E is numb
    from same vertex v (Same as step 2). If BFS traversal
    doesn’t visit all vertices, then return false. 
    Otherwise, return true.
+
+Two times BFS(2*(V+E))+O(n)= O(V+E)
 
 ## gameClient
 
