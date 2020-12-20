@@ -84,3 +84,7 @@ this class contains 5 objects such as level number, id of the player, a 'window'
 ![image](https://user-images.githubusercontent.com/73400995/102698421-badaa500-4245-11eb-9a82-48beaa5d3186.png)
 
 _Exapmle: the game running level 22 with id 123456789_
+
+<img width="157" alt="grades" src="https://user-images.githubusercontent.com/73400995/102710452-15621880-42bb-11eb-81f6-f7e7e1ef3500.png">
+
+_Score table by levels_
