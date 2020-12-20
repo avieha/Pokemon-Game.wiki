@@ -69,6 +69,8 @@ Dijkstra's algorithm, BFS traversal, Kosaraju's- BFS based simple algorithm that
 5) Print distance array dist[] to print all shortest
    paths.
 
+The algorithm uses a min-priority queue and runs in time {\displaystyle \Theta ((|V|+|E|)\log |V|)}{\displaystyle \Theta ((|V|+|E|)\log |V|)}(where {\displaystyle |V|}|V| is the number of nodes and {\displaystyle |E|}|E| is the number of edges)
+
 * BFS traversal:
 Let's examine the BFS algorithm on the following undirected graph:
 Node 0 has neighbors: 1, 3, 2
@@ -87,6 +89,8 @@ Since they are added to the queue before any nodes "further" away from the start
 8) Remove the first element from the queue, in this case 2, mark it as visited
 9) Add all 2's unvisited neighbors to the queue (again, there are none)
 10) The queue is now empty, BFS has finished
+
+Time Complexity: O(V+E) where V is number of vertices in the graph and E is number of edges in the graph.
 
 * Kosaraju's algorithm:
 1) Initialize all vertices as not visited.
