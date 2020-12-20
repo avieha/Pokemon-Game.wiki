@@ -70,6 +70,23 @@ Dijkstra's algorithm, BFS traversal, Kosaraju's- BFS based simple algorithm that
    paths.
 
 * BFS traversal:
+Let's examine the BFS algorithm on the following undirected graph:
+Node 0 has neighbors: 1, 3, 2
+Node 1 has neighbors: 0
+Node 2 has neighbors: 3, 0
+Node 3 has neighbors: 2, 0
+We can pick any node to start from, so let's start with 1. We repeat the process of adding and removing nodes from the queue until the queue is empty.
+Since they are added to the queue before any nodes "further" away from the starting node are added to the queue, we know the closer ones will be processed first.
+1) We start off by having a queue that contains only node 1
+2) Remove the first element from the queue, in this case 1, mark it as visited
+3) Add all 1's unvisited neighbors to the queue (only 0)
+4) Remove the first element from the queue, in this case 0, mark it as visited
+5) Add all 0's unvisited neighbors to the queue (nodes 3 and 2, 1 has been marked as visited already)
+6) Remove the first element from the queue, in this case 3, mark it as visited
+7) Add all 3's unvisited neighbors to the queue (there are none)
+8) Remove the first element from the queue, in this case 2, mark it as visited
+9) Add all 2's unvisited neighbors to the queue (again, there are none)
+10) The queue is now empty, BFS has finished
 
 * Kosaraju's algorithm:
 1) Initialize all vertices as not visited.
@@ -136,3 +153,4 @@ _Score table by levels_
 ## Sources
 
 Dijkstra's algorithm: https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-using-priority_queue-stl/
+BFS algorithm: https://stackabuse.com/graphs-in-java-breadth-first-search-bfs/ 
