@@ -27,6 +27,6 @@ and the game will start.
 ![image](https://user-images.githubusercontent.com/73400995/102716134-8832ba00-42e2-11eb-9a21-c29038a73f7e.png)
 _from left to right: level number, id, minimize button, maximize button, Escape button_
 
-![image](https://user-images.githubusercontent.com/73400995/102716088-3db13d80-42e2-11eb-9ddf-5372a9da81bf.png)
+![image](https://user-images.githubusercontent.com/73400995/102716195-ebbce780-42e2-11eb-882f-c02d698795c3.png)
 
 _example for resizing the window_
