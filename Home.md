@@ -155,10 +155,6 @@ this class contains 5 objects such as level number, id of the player, a 'window'
 
 _Exapmle: the game running level 22 with id 123456789_
 
-<img width="157" alt="scores" src="https://user-images.githubusercontent.com/73400995/102710498-6ffb7480-42bb-11eb-849f-1efe8cb017b6.png">
-
-_Score table by levels_
-
 ## Sources
 
 Dijkstra's algorithm: https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-using-priority_queue-stl/
