@@ -133,6 +133,6 @@ _Exapmle: the game running level 22 with id 123456789_
 
 _Score table by levels_
 
-## Source
+## Sources
 
 Dijkstr's algorithm: https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-using-priority_queue-stl/
