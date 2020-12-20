@@ -40,6 +40,48 @@ a method that returns a specific node according to a given id, a methods that re
 
 * Vertex - (inner class in DWGraph_Algo) an inner class that attaches a node with a double weight value to make easy the use of the dijkstra algorithm in the methods, useful for maintaining the shortest path from src to this node.
 
+## Algorithms
+Dijkstra's algorithm, BFS traversal, Kosaraju's- BFS based simple algorithm that does two BFS traversals of graph.
+
+* Dijkstra's algorithm:
+1) Initialize distances of all vertices as infinite.
+2) Create an empty priority_queue pq.  Every item
+   of pq is a pair (weight, vertex). Weight (or 
+   distance) is used used as first item  of pair
+   as first item is by default used to compare
+   two pairs
+3) Insert source vertex into pq and make its
+   distance as 0.
+4) While either pq doesn't become empty
+    a) Extract minimum distance vertex from pq. 
+       Let the extracted vertex be u.
+    b) Loop through all adjacent of u and do 
+       following for every vertex v.
+           // If there is a shorter path to v
+           // through u. 
+           If dist[v] > dist[u] + weight(u, v)
+               (i) Update distance of v, i.e., do
+                     dist[v] = dist[u] + weight(u, v)
+               (ii) Insert v into the pq (Even if v is
+                    already there)      
+5) Print distance array dist[] to print all shortest
+   paths.
+
+* BFS traversal:
+
+* Kosaraju's algorithm:
+1) Initialize all vertices as not visited.
+2) Do a BFS traversal of graph starting from 
+   any arbitrary vertex v. If BFS traversal 
+   doesn’t visit all vertices, then return false.
+3) Reverse all edges (or find transpose or reverse 
+   of graph)
+4) Mark all vertices as not visited in reversed graph.
+5) Again do a BFS traversal of reversed graph starting
+   from same vertex v (Same as step 2). If BFS traversal
+   doesn’t visit all vertices, then return false. 
+   Otherwise, return true.
+
 ## gameClient
 
 * CL_Agent - this class represents and agent, including id, score, location on the graph, speed, current edge and current node. the agent also contains a DWGraph_DS which represents the graph of the game.
