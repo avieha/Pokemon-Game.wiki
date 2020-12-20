@@ -107,6 +107,9 @@ Time Complexity: O(V+E) where V is number of vertices in the graph and E is numb
 
 Two times BFS(2*(V+E))+O(n)= O(V+E)
 
+* nextNodeDist algorithm (self-made algorithm used in Ex2 class)
+this algorithm runs when the program finds that a certain agent has no destination to go to(-1), then the method is called by 'moveAgents' method with a game_service, agent id and src(represents the current node of the agent). using a HashMap, the algorithm is iterating over the pokemons and finds if one of them is already at another agent's destination, if so it moves to the next pokemon, otherwise it starts calculating if this pokemon is the closest from all the other pokemons, and saves the pokemon's edge. after the iteration has ended, we call the 'shortestpath' (List) from src to the pokemon's edge dest, and returns back the second object on the way-list to the 'moveAgents'.
+
 ## gameClient
 
 * CL_Agent - this class represents and agent, including id, score, location on the graph, speed, current edge and current node. the agent also contains a DWGraph_DS which represents the graph of the game.
